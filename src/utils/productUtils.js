@@ -9,6 +9,7 @@ export const PAGE_SIZE = 6;
 const rubles = new Intl.NumberFormat('ru-RU', {
   style: 'currency',
   currency: 'RUB',
+  minimumFractionDigits: 0,
   maximumFractionDigits: 2,
 });
 

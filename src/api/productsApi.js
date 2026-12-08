@@ -8,6 +8,7 @@ function validProduct(product) {
     Number.isFinite(product.price) && product.price > 0 &&
     Number.isFinite(product.rating) && product.rating >= 0 && product.rating <= 5 &&
     typeof product.isAvailable === 'boolean' &&
+    typeof product.image === 'string' &&
     /^images\/[a-z0-9.-]+\.(webp|svg)$/.test(product.image) &&
     typeof product.description === 'string' &&
     typeof product.feature === 'string';

@@ -15,23 +15,23 @@ const emit = defineEmits(['reset']);
   <aside class="filter panel" aria-label="Фильтры каталога">
     <h2>Фильтры</h2>
     <SearchInput v-model="query" />
-    <label>
-      Категория
-      <select v-model="category">
+    <div>
+      <label for="catalog-category">Категория</label>
+      <select id="catalog-category" v-model="category">
         <option value="">Все категории</option>
         <option v-for="(label, value) in categories" :key="value" :value="value">{{ label }}</option>
       </select>
-    </label>
-    <label>
-      Сортировка
-      <select v-model="sort">
-        <option value="">Исходный порядок</option>
+    </div>
+    <div>
+      <label for="catalog-sort">Сортировка</label>
+      <select id="catalog-sort" v-model="sort">
+        <option value="">По умолчанию</option>
         <option value="price-asc">Сначала дешевле</option>
         <option value="price-desc">Сначала дороже</option>
         <option value="title">По названию</option>
         <option value="rating">По рейтингу</option>
       </select>
-    </label>
+    </div>
     <fieldset>
       <legend>Цена, ₽</legend>
       <div class="price-fields">
