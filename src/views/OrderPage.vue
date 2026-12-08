@@ -1,6 +1,7 @@
 <script setup>
 import { computed, onMounted, reactive, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
+import AppBreadcrumbs from '../components/AppBreadcrumbs.vue';
 import FormField from '../components/FormField.vue';
 import CartSummary from '../components/CartSummary.vue';
 import LoadingState from '../components/LoadingState.vue';
@@ -98,6 +99,7 @@ onMounted(load);
 
 <template>
   <div class="container page">
+    <AppBreadcrumbs current="Заявка на заказ" />
     <div class="page-title"><h1>Заявка на заказ</h1><p>Выберите лампу или оформите заявку на товары из корзины.</p></div>
     <LoadingState v-if="loading" />
     <ErrorState v-else-if="error" :message="error" @retry="load" />

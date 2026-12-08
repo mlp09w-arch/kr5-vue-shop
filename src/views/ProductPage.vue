@@ -1,7 +1,8 @@
 <script setup>
-import { onMounted, watch } from 'vue';
+import { computed, onMounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { getProductById } from '../api/productsApi.js';
+import AppBreadcrumbs from '../components/AppBreadcrumbs.vue';
 import LoadingState from '../components/LoadingState.vue';
 import ErrorState from '../components/ErrorState.vue';
 import EmptyState from '../components/EmptyState.vue';
@@ -17,6 +18,10 @@ const { data: product, loading, error, load } = useProducts(
 );
 const { add } = useCart();
 const { ids, toggle } = useFavorites();
+const breadcrumbTitle = computed(() => {
+  if (loading.value || error.value) return 'Товар';
+  return product.value?.title ?? 'Товар не найден';
+});
 
 onMounted(load);
 watch(() => route.params.productId, id => {
@@ -26,7 +31,7 @@ watch(() => route.params.productId, id => {
 
 <template>
   <div class="container page">
-    <RouterLink class="back-link" to="/catalog">Вернуться в каталог</RouterLink>
+    <AppBreadcrumbs :current="breadcrumbTitle" :parent="{ label: 'Каталог', to: { name: 'catalog' } }" />
     <LoadingState v-if="loading" />
     <ErrorState v-else-if="error" :message="error" @retry="load" />
     <EmptyState v-else-if="!product" title="Товар не найден" description="Проверьте адрес или выберите другую лампу.">

@@ -94,9 +94,9 @@
     "price": 3790,
     "rating": 4.7,
     "isAvailable": true,
-    "image": "images/lamp-13.svg",
-    "description": "Терракотовая лампа с поворотным плафоном для чтения и работы.",
-    "feature": "Поворотный плафон"
+    "image": "images/lamp-13.webp",
+    "description": "Терракотовый плафон на изогнутой стойке для чтения и работы.",
+    "feature": "Изогнутая стойка"
   },
   {
     "id": 14,
@@ -105,7 +105,7 @@
     "price": 4590,
     "rating": 4.6,
     "isAvailable": true,
-    "image": "images/lamp-14.svg",
+    "image": "images/lamp-14.webp",
     "description": "Сине-серая лампа с широким плафоном для освещения рабочего стола.",
     "feature": "Широкая световая панель"
   },
@@ -116,9 +116,9 @@
     "price": 5290,
     "rating": 4.8,
     "isAvailable": true,
-    "image": "images/lamp-15.svg",
-    "description": "Лаконичная лампа с тонким подвижным плечом и устойчивой подставкой.",
-    "feature": "Подвижное плечо"
+    "image": "images/lamp-15.webp",
+    "description": "Лаконичная лампа с тонкой металлической стойкой и компактной подставкой.",
+    "feature": "Тонкая металлическая стойка"
   },
   {
     "id": 16,
@@ -127,9 +127,9 @@
     "price": 3290,
     "rating": 4.5,
     "isAvailable": false,
-    "image": "images/lamp-16.svg",
-    "description": "Компактная мятная лампа с наклонным плафоном для небольшого стола.",
-    "feature": "Наклонный плафон"
+    "image": "images/lamp-16.webp",
+    "description": "Зелёная рабочая лампа с наклонным плафоном на шарнирном кронштейне.",
+    "feature": "Шарнирный кронштейн"
   },
   {
     "id": 17,
@@ -138,7 +138,7 @@
     "price": 5490,
     "rating": 4.6,
     "isAvailable": true,
-    "image": "images/lamp-17.svg",
+    "image": "images/lamp-17.webp",
     "description": "Песочный абажур и невысокое основание для прикроватной тумбы.",
     "feature": "Широкий абажур"
   },
@@ -149,8 +149,8 @@
     "price": 6790,
     "rating": 4.9,
     "isAvailable": true,
-    "image": "images/lamp-18.svg",
-    "description": "Светлый матовый плафон на серебристой стойке для мягкого вечернего света.",
+    "image": "images/lamp-18.webp",
+    "description": "Светлый матовый плафон и блестящее металлическое основание.",
     "feature": "Светлый матовый плафон"
   },
   {
@@ -160,9 +160,9 @@
     "price": 6190,
     "rating": 4.7,
     "isAvailable": true,
-    "image": "images/lamp-19.svg",
-    "description": "Лампа с зелёным основанием и светлым абажуром для гостиной.",
-    "feature": "Абажур натурального оттенка"
+    "image": "images/lamp-19.webp",
+    "description": "Лампа с зелёным рельефным основанием и красным абажуром.",
+    "feature": "Зелёное рельефное основание"
   },
   {
     "id": 20,
@@ -171,9 +171,9 @@
     "price": 5790,
     "rating": 4.9,
     "isAvailable": true,
-    "image": "images/lamp-20.svg",
-    "description": "Круглый молочный плафон на низкой подставке освещает полку или тумбу.",
-    "feature": "Круглый плафон"
+    "image": "images/lamp-20.webp",
+    "description": "Шарообразная матовая лампочка на невысокой деревянной подставке.",
+    "feature": "Шарообразная лампочка"
   },
   {
     "id": 21,
@@ -182,9 +182,9 @@
     "price": 6990,
     "rating": 4.8,
     "isAvailable": true,
-    "image": "images/lamp-21.svg",
-    "description": "Мягкие линии бирюзового плафона и тёплое свечение для зоны отдыха.",
-    "feature": "Каплевидный плафон"
+    "image": "images/lamp-21.webp",
+    "description": "Декоративная лампа с фигурным керамическим плафоном и сине-зелёным узором.",
+    "feature": "Плафон со стеклянными вставками"
   },
   {
     "id": 22,
@@ -193,8 +193,8 @@
     "price": 7690,
     "rating": 4.7,
     "isAvailable": false,
-    "image": "images/lamp-22.svg",
-    "description": "Лампа с округлым ребристым основанием и широким тёплым плафоном.",
-    "feature": "Ребристое основание"
+    "image": "images/lamp-22.webp",
+    "description": "Лампа с округлым плетёным основанием и широким абажуром.",
+    "feature": "Плетёное основание"
   }
 ]

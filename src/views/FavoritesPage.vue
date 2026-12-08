@@ -1,5 +1,6 @@
 <script setup>
 import { computed, onMounted, watch } from 'vue';
+import AppBreadcrumbs from '../components/AppBreadcrumbs.vue';
 import ProductList from '../components/ProductList.vue';
 import EmptyState from '../components/EmptyState.vue';
 import LoadingState from '../components/LoadingState.vue';
@@ -18,6 +19,7 @@ onMounted(load);
 
 <template>
   <div class="container page">
+    <AppBreadcrumbs current="Избранное" />
     <div class="page-title"><h1>Избранное</h1><p>Лампы, к которым вы хотите вернуться.</p></div>
     <LoadingState v-if="loading" />
     <ErrorState v-else-if="error" :message="error" @retry="load" />

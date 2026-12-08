@@ -1,5 +1,6 @@
 <script setup>
 import { onMounted, ref, watch } from 'vue';
+import AppBreadcrumbs from '../components/AppBreadcrumbs.vue';
 import CartItem from '../components/CartItem.vue';
 import CartSummary from '../components/CartSummary.vue';
 import EmptyState from '../components/EmptyState.vue';
@@ -26,6 +27,7 @@ onMounted(load);
 
 <template>
   <div class="container page">
+    <AppBreadcrumbs current="Корзина" />
     <div class="page-title"><h1>Корзина</h1><p>Проверьте товары и количество перед оформлением.</p></div>
     <LoadingState v-if="loading" />
     <ErrorState v-else-if="error" :message="error" @retry="load" />

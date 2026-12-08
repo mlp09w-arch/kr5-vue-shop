@@ -1,6 +1,7 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
+import AppBreadcrumbs from '../components/AppBreadcrumbs.vue';
 import CatalogControls from '../components/CatalogControls.vue';
 import ProductList from '../components/ProductList.vue';
 import EmptyState from '../components/EmptyState.vue';
@@ -62,6 +63,7 @@ onMounted(load);
 
 <template>
   <div class="container page">
+    <AppBreadcrumbs current="Каталог" />
     <div class="page-title"><h1>Каталог ламп</h1><p>Выберите свет для своего пространства.</p></div>
     <LoadingState v-if="loading" />
     <ErrorState v-else-if="error" :message="error" @retry="load" />
