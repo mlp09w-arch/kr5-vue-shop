@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "title": "Лайм",
+    "category": "work",
+    "price": 3490,
+    "isAvailable": true,
+    "image": "images/lamp-green.webp",
+    "description": "Зелёная лампа с регулируемым кронштейном для рабочего стола.",
+    "rating": 4.8,
+    "feature": "Цоколь E27 и регулируемый кронштейн"
+  },
+  {
+    "id": 2,
+    "title": "Классика",
+    "category": "classic",
+    "price": 5990,
+    "isAvailable": true,
+    "image": "images/lamp-beige.webp",
+    "description": "Бежевый тканевый абажур и золотистое основание для уютного вечера.",
+    "rating": 4.7,
+    "feature": "Тканевый абажур"
+  },
+  {
+    "id": 3,
+    "title": "Нуар",
+    "category": "classic",
+    "price": 6490,
+    "isAvailable": false,
+    "image": "images/lamp-black.webp",
+    "description": "Чёрная настольная лампа со сдержанным силуэтом и тканевым абажуром.",
+    "rating": 4.5,
+    "feature": "Тканевый абажур"
+  },
+  {
+    "id": 4,
+    "title": "Лесная птица",
+    "category": "decor",
+    "price": 8990,
+    "isAvailable": true,
+    "image": "images/lamp-bird.webp",
+    "description": "Декоративная лампа с фигуркой птицы и резным плафоном.",
+    "rating": 4.9,
+    "feature": "Резной плафон"
+  },
+  {
+    "id": 9,
+    "title": "Кристалл",
+    "category": "classic",
+    "price": 6490,
+    "isAvailable": true,
+    "image": "images/lamp-crystal.webp",
+    "description": "Белый абажур, изогнутая светлая ножка и прозрачные декоративные подвески.",
+    "rating": 4.8,
+    "feature": "Декоративные подвески"
+  },
+  {
+    "id": 10,
+    "title": "Графит",
+    "category": "work",
+    "price": 2990,
+    "isAvailable": true,
+    "image": "images/lamp-graphite.webp",
+    "description": "Чёрная рабочая лампа с гибкой ножкой и круглым основанием.",
+    "rating": 4.6,
+    "feature": "Гибкая ножка"
+  },
+  {
+    "id": 11,
+    "title": "Лесной уют",
+    "category": "decor",
+    "price": 7490,
+    "isAvailable": true,
+    "image": "images/lamp-amber.webp",
+    "description": "Округлое основание с древесным рисунком и фактурный абажур с тёплым свечением.",
+    "rating": 4.9,
+    "feature": "Фактурный абажур"
+  },
+  {
+    "id": 12,
+    "title": "Банкир",
+    "category": "classic",
+    "price": 7990,
+    "isAvailable": false,
+    "image": "images/lamp-banker.webp",
+    "description": "Зелёный вытянутый плафон, золотистая ножка и выключатель-цепочка.",
+    "rating": 4.7,
+    "feature": "Выключатель на цепочке"
+  },
+  {
+    "id": 13,
+    "title": "Фокус",
+    "category": "work",
+    "price": 3790,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/lamp-13.svg",
+    "description": "Терракотовая лампа с поворотным плафоном для чтения и работы.",
+    "feature": "Поворотный плафон"
+  },
+  {
+    "id": 14,
+    "title": "Север",
+    "category": "work",
+    "price": 4590,
+    "rating": 4.6,
+    "isAvailable": true,
+    "image": "images/lamp-14.svg",
+    "description": "Сине-серая лампа с широким плафоном для освещения рабочего стола.",
+    "feature": "Широкая световая панель"
+  },
+  {
+    "id": 15,
+    "title": "Линия",
+    "category": "work",
+    "price": 5290,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/lamp-15.svg",
+    "description": "Лаконичная лампа с тонким подвижным плечом и устойчивой подставкой.",
+    "feature": "Подвижное плечо"
+  },
+  {
+    "id": 16,
+    "title": "Мята",
+    "category": "work",
+    "price": 3290,
+    "rating": 4.5,
+    "isAvailable": false,
+    "image": "images/lamp-16.svg",
+    "description": "Компактная мятная лампа с наклонным плафоном для небольшого стола.",
+    "feature": "Наклонный плафон"
+  },
+  {
+    "id": 17,
+    "title": "Песок",
+    "category": "classic",
+    "price": 5490,
+    "rating": 4.6,
+    "isAvailable": true,
+    "image": "images/lamp-17.svg",
+    "description": "Песочный абажур и невысокое основание для прикроватной тумбы.",
+    "feature": "Широкий абажур"
+  },
+  {
+    "id": 18,
+    "title": "Опал",
+    "category": "classic",
+    "price": 6790,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/lamp-18.svg",
+    "description": "Светлый матовый плафон на серебристой стойке для мягкого вечернего света.",
+    "feature": "Светлый матовый плафон"
+  },
+  {
+    "id": 19,
+    "title": "Шалфей",
+    "category": "classic",
+    "price": 6190,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/lamp-19.svg",
+    "description": "Лампа с зелёным основанием и светлым абажуром для гостиной.",
+    "feature": "Абажур натурального оттенка"
+  },
+  {
+    "id": 20,
+    "title": "Луна",
+    "category": "decor",
+    "price": 5790,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/lamp-20.svg",
+    "description": "Круглый молочный плафон на низкой подставке освещает полку или тумбу.",
+    "feature": "Круглый плафон"
+  },
+  {
+    "id": 21,
+    "title": "Капля",
+    "category": "decor",
+    "price": 6990,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/lamp-21.svg",
+    "description": "Мягкие линии бирюзового плафона и тёплое свечение для зоны отдыха.",
+    "feature": "Каплевидный плафон"
+  },
+  {
+    "id": 22,
+    "title": "Терра",
+    "category": "decor",
+    "price": 7690,
+    "rating": 4.7,
+    "isAvailable": false,
+    "image": "images/lamp-22.svg",
+    "description": "Лампа с округлым ребристым основанием и широким тёплым плафоном.",
+    "feature": "Ребристое основание"
+  }
+]
